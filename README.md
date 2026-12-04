@@ -176,6 +176,9 @@ The `index=False` parameter prevents Pandas from exporting the DataFrame index a
 
 The CSV file can be used for further analysis with Python, Excel, Power BI, or other data analysis tools.
 
+## Enjoy vandaro music!!!
+If you're a fan of music...Here is the link to my Spotify playlist: https://open.spotify.com/playlist/5PPe3uic0mxr4E5xhhbG0Z?si=nKdW9MEzQQa9g5oDH_UmSA 
+
 ## Python Concepts Demonstrated
 
 This project provided practical experience with:
